@@ -374,7 +374,7 @@ b {
 .field strong { display: block; font-size: 1.02rem; }
 .search-btn { height: 100%; min-height: 70px; border-radius: 18px; }
 
-main { padding: 58px 0 80px; }
+main { padding: 58px 0 0px ; }
 
 .section-head {
 	display: flex;
