@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/CSS/styles.css" />
+    <link rel="stylesheet" href="../CSS/styles.css" />
+    <link rel="stylesheet" href="../CSS/styles_packages.css">
+
     <title>Packages</title>
 </head>
 <body>
@@ -29,5 +30,59 @@
         </div>
       </div>
     </header>
+
+    <main class="packages-container">
+        <section class="packages-hero">
+            <h1>Nossos Pacotes</h1>
+            <p>Selecione a opção que melhor se adapta ao seu perfil e orçamento.</p>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="basic">Essencial</button>
+                <button class="filter-btn" data-filter="popular">Mais Procurados</button>
+                <button class="filter-btn" data-filter="vip">VIP</button>
+            </div>
+        </section>
+
+        <section class="packages-grid">
+
+            <article class="package-card" data-category="basic">
+                <h2>Pacote Essencial</h2>
+                <p class="price">R$ 600,00 <span>/ pessoa</span></p>
+                <ul class="features">
+                    <li>Acesso padrão</li>
+                    <li>Suporte básico</li>
+                    <li>Cancelamento gratuito até 48h</li>
+                </ul>
+                <a href="booking.html?package=essencial" class="btn-book">Reservar</a>
+            </article>
+
+            <article class="package-card featured" data-category="popular">
+                <span class="badge">Mais Popular</span>
+                <h2>Pacote Completo</h2>
+                <p class="price">R$ 1.200,00 <span>/ pessoa</span></p>
+                <ul class="features">
+                    <li>Tudo do Pacote Essencial</li>
+                    <li>Transporte e guia incluídos</li>
+                    <li>Acesso prioritário</li>
+                </ul>
+                <a href="booking.html?package=completo" class="btn-book">Reservar</a>
+            </article>
+
+            <article class="package-card" data-category="vip">
+                <h2>Pacote VIP</h2>
+                <p class="price">R$ 2.000,00 <span>/ pessoa</span></p>
+                <ul class="features">
+                    <li>Experiência privada</li>
+                    <li>Atendimento dedicado 24/7</li>
+                    <li>Benefícios exclusivos</li>
+                </ul>
+                <a href="booking.html?package=vip" class="btn-book">Reservar</a>
+            </article>
+        </section>
+    </main>
+
+    <script src="../JS/script.js"></script>
+
 </body>
 </html>
