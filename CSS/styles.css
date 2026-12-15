@@ -1,3 +1,4 @@
+ /* #region - Geral */
  :root {
 	--primary: #0b5cff;
 	--primary-dark: #084ac5;
@@ -161,8 +162,6 @@ a { text-decoration: none; color: inherit; }
 	background: rgba(11, 92, 255, 0.08);
 	color: var(--primary-dark);
 }
-
-
 
 .booking {
 	
@@ -659,3 +658,83 @@ main { padding: 58px 0 80px; }
 	.flight-hero { position: relative; left: 0; width: 100%; }
 	.section-head { flex-direction: column; align-items: flex-start; }
 }
+
+/* #endregion */
+
+/* #region - Login */
+
+    .login-container{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 90vh;
+    }
+
+    .login-form {
+        background-color: gray;
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+        border-radius: 1rem;
+    }
+
+/* #endregion */
+
+/* #region - Create */
+
+    .create-form {
+        background-color: gray;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        border-radius: 1rem;
+    }
+
+    .create-form .form-group {
+        grid-template-columns: 130px 320px;
+    }
+
+    .hidden {
+        display: none;
+    }
+
+/* #endregion */
+
+/* #region - Buttons */
+
+    .buttons {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    .btn-toggle {
+        padding: 10px 20px;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+/* #endregion */
+
+/* #region - Forms */
+
+    .form-group {
+        display: grid;
+        grid-template-columns: 80px 300px;
+        align-items: center;
+        margin-bottom: 15px;
+    }
+
+    .form-group input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+/* #endregion */
+
+

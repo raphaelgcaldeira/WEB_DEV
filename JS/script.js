@@ -1,3 +1,5 @@
+
+
 function alternarTelas() {
     const createForm = document.querySelector('.create-form');
     const loginForm = document.querySelector('.login-form');
@@ -5,6 +7,9 @@ function alternarTelas() {
     createForm.classList.toggle('hidden');
     loginForm.classList.toggle('hidden');
 }
+
+
+
 
 document.addEventListener('DOMContentLoaded', () => {
     const formLogin = document.getElementById('form-login');

@@ -5,7 +5,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="/CSS/styles.css" />
-    <title>Travelly | Reserve sua próxima aventura</title> 
+    <title>Travelly | Reserve sua próxima aventura</title>
+    <script src="/JS/script.js" language="JavaScript"></script>
   </head>
   <body>
     
@@ -26,7 +27,7 @@
 
         <div class="nav-actions">
           <a href="/pages/login.html"><button class="btn btn-secondary">Entrar</button></a>
-          <a href="/pages/createaccount.html"><button class="btn btn-primary">Criar conta</button></a>
+          <a href="/pages/login.html?create=true"><button class="btn btn-primary" >Criar conta</button></a>
         </div>
       </div>
     </header>
@@ -229,5 +230,11 @@
         </div>
       </div>
     </main>
+    <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('create') === 'true') {
+        alternarTelas();
+    }
+  </script>
   </body>
 </html>

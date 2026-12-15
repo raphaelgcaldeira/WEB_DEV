@@ -25,9 +25,15 @@
 
         <div class="nav-actions">
           <a href="/pages/login.html"><button class="btn btn-secondary">Entrar</button></a>
-          <a href="/pages/createaccount.html"><button class="btn btn-primary">Criar conta</button></a>
+          <a href="/pages/login.html?create=true"><button class="btn btn-primary" >Criar conta</button></a>
         </div>
       </div>
     </header>
+    <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('create') === 'true') {
+        alternarTelas();
+    }
+  </script>
 </body>
 </html>
